@@ -19,12 +19,14 @@ RDEPENDS:${PN} = " \
 SRC_URI:append:j721s2 = " \
     file://run_vm016_csi0.sh \
     file://run_vm016_isp_csi0.sh \
+    file://run_vm016_isp_ldc_csi0.sh \
     file://run_vm016_isp_csi0_port0.sh \
     file://run_vm016_isp_csi0_port1.sh \
     file://run_vm016_isp_csi0_port01.sh \
     file://run_vm016_isp_csi1_port0.sh \
     file://run_vm016_isp_csi0_object_det.sh \
     file://run_vm016_isp_csi0_keypoint_det.sh \
+    file://run_vm016_isp_ldc_csi0_port01.sh \
     file://run_vm020_isp_csi0_port0.sh \
     file://run_vm020_isp_csi0_port1.sh \
     file://run_vm020_isp_csi1_port0.sh \
