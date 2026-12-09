@@ -20,7 +20,7 @@ if [ ${SAVE_IMAGES} -gt 0 ]; then
 	mkdir -p /tmp/ldc/
 	PIPELINE_END="tee name=t ! queue ! autovideosink sync=false t. ! queue name=png ! videoconvert ! video/x-raw,format=RGB ! videorate ! video/x-raw,framerate=1/3 ! pngenc ! multifilesink location=/tmp/ldc/file-%02d.png"
 else
-	PIPELINE_END="videoconvert ! autovideosink sync=false"
+	PIPELINE_END="videoconvert ! fpsdisplaysink sync=false"
 fi
 
 gst-launch-1.0 udpsrc port=${UDP_PORT} ! application/x-rtp,media=video,clock-rate=90000,encoding-name=H264,payload=96 ! \
